@@ -4,5 +4,3 @@ I'm building real-time embedded systems on QNX and Raspberry Pi 5, starting with
 Next up: a CAN bus intrusion detector.
 
 **Stack:** Embedded C, QNX, Linux, CAN, Python, Git
-
-**Contact:** [LinkedIn link]
